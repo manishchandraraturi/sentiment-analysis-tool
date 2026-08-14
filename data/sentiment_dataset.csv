@@ -1,0 +1,661 @@
+text,sentiment
+"I absolutely love this product, it works perfectly",positive
+"This is the best purchase I have made all year",positive
+"Amazing quality and fast shipping, very happy",positive
+"Excellent service, will definitely buy again",positive
+"The staff was so friendly and helpful",positive
+"This exceeded all my expectations",positive
+"Fantastic experience from start to finish",positive
+"I am extremely satisfied with the results",positive
+"Great value for the price, highly recommend",positive
+"Wonderful customer support, solved my issue instantly",positive
+"The food was delicious and beautifully presented",positive
+"I had a great time, everything went smoothly",positive
+"This app is so easy to use and intuitive",positive
+"Top notch quality, exceeded my expectations",positive
+"Very pleased with how this turned out",positive
+"This is terrible, I want a refund immediately",negative
+"Worst customer service I have ever experienced",negative
+"The product broke after just one use",negative
+"I am very disappointed with this purchase",negative
+"This was a complete waste of money",negative
+"The delivery was late and the package was damaged",negative
+"Extremely poor quality, do not buy this",negative
+"I regret ordering from this company",negative
+"The app keeps crashing and is unusable",negative
+"Rude staff and a horrible experience overall",negative
+"This did not work as advertised at all",negative
+"I am furious about how this was handled",negative
+"The food was cold and tasteless",negative
+"Completely unacceptable service, never again",negative
+"This is the worst app I have ever used",negative
+"The package arrived on time as expected",neutral
+"It works fine, nothing special about it",neutral
+"The product is okay, does what it says",neutral
+"I have mixed feelings about this purchase",neutral
+"It is an average experience, nothing more",neutral
+"The service was neither good nor bad",neutral
+"This meets basic expectations",neutral
+"It's a standard product, does the job",neutral
+"Not bad but not great either",neutral
+"The quality is acceptable for the price",neutral
+"I don't have strong opinions on this",neutral
+"It functions as described in the manual",neutral
+"The experience was fairly ordinary",neutral
+"Nothing stood out to me about this",neutral
+"It's a decent option among many others",neutral
+"The battery life lasted the whole day and the screen is bright",positive
+"Customer support ignored my emails for two weeks",negative
+"Setup was straightforward and the manual was clear",positive
+"The interface is confusing and hard to navigate",negative
+"Delivery took the usual amount of time",neutral
+"I was blown away by how well this performed",positive
+"This is unacceptable, I am asking for a full refund",negative
+"The color looked different from the pictures online",negative
+"Solid build quality and comfortable to use daily",positive
+"It arrived in the standard packaging, nothing unusual",neutral
+"Absolutely thrilled with my purchase, five stars",positive
+"The instructions were unclear and confusing",negative
+"This works exactly as expected, no surprises",neutral
+"I can't believe how bad this experience was",negative
+"Everything about this exceeded my hopes",positive
+"Extremely unhappy with this app, do not buy",negative
+"Extremely unhappy with this website, do not buy",negative
+"Wonderful experience with this laptop, will buy again",positive
+"I regret buying this laptop, total letdown",negative
+"I hate this hotel, complete waste of money",negative
+"Absolutely fantastic restaurant, highly recommend it",positive
+"Absolutely fantastic book, highly recommend it",positive
+"I'm so happy with this tool, five stars",positive
+This book is defective and loads badly,negative
+"It's a decent website, works reasonably well",neutral
+"Worst headphones I have ever used, very disappointing",negative
+"Great movie, works exactly as promised",positive
+The movie is terrible and functions poorly,negative
+"It's a standard device, does what it says",neutral
+"This device is neither good nor bad, just fine",neutral
+This website is amazing and works great,positive
+The app is acceptable for the price,neutral
+This hotel is amazing and loads great,positive
+"The tool is okay, it functions as expected",neutral
+"I really love the laptop, it performs perfectly",positive
+"I really love the website, it works perfectly",positive
+"Wonderful experience with this product, will buy again",positive
+The website is acceptable for the price,neutral
+"The subscription is fine, nothing to complain about",neutral
+"I regret buying this restaurant, total letdown",negative
+"The laptop is okay, it functions as expected",neutral
+"Great gadget, works exactly as promised",positive
+This laptop is amazing and functions great,positive
+The product is acceptable for the price,neutral
+"This product is neither good nor bad, just fine",neutral
+"The product is fine, nothing to complain about",neutral
+"I really love the game, it functions perfectly",positive
+"The tool functions normally, works as described",neutral
+"It's a standard headphones, does what it says",neutral
+"The gadget broke immediately, awful quality",negative
+"This restaurant never responds properly, frustrating",negative
+"Horrible experience, the movie failed completely",negative
+"It's a standard subscription, does what it says",neutral
+"This device made my day, truly impressive",positive
+"I'm so happy with this hotel, five stars",positive
+"Absolutely fantastic software, highly recommend it",positive
+"The device works fine, no major issues",neutral
+The course is terrible and loads poorly,negative
+"I'm so happy with this book, five stars",positive
+"This headphones is neither good nor bad, just fine",neutral
+"The website functions normally, responds as described",neutral
+The delivery is top quality and operates smoothly,positive
+"It's a decent laptop, works reasonably well",neutral
+"This course is neither good nor bad, just fine",neutral
+"The gadget functions normally, responds as described",neutral
+"Nothing special about this movie, it's average",neutral
+"This gadget made my day, truly impressive",positive
+"An ordinary subscription, meets basic requirements",neutral
+The website is top quality and functions smoothly,positive
+"The book is fine, nothing to complain about",neutral
+"I'm so happy with this website, five stars",positive
+"The book is a disaster, asking for a refund",negative
+This device is defective and operates badly,negative
+"The service broke immediately, awful quality",negative
+The camera is terrible and runs poorly,negative
+"This movie made my day, truly impressive",positive
+"The software is fine, nothing to complain about",neutral
+"The camera functions normally, performs as described",neutral
+The tool exceeded my expectations completely,positive
+"It's a standard website, does what it says",neutral
+"Worst restaurant I have ever used, very disappointing",negative
+This device is amazing and works great,positive
+"Horrible experience, the camera failed completely",negative
+"Great camera, works exactly as promised",positive
+The restaurant exceeded my expectations completely,positive
+The product exceeded my expectations completely,positive
+This app is amazing and functions great,positive
+"The hotel is fine, nothing to complain about",neutral
+"This software is neither good nor bad, just fine",neutral
+"This gadget is neither good nor bad, just fine",neutral
+"I really love the app, it works perfectly",positive
+"The app is okay, it runs as expected",neutral
+"The product is a disaster, asking for a refund",negative
+"The device is fine, nothing to complain about",neutral
+The product is terrible and functions poorly,negative
+"An ordinary laptop, meets basic requirements",neutral
+The course is acceptable for the price,neutral
+"Wonderful experience with this software, will buy again",positive
+"The subscription works fine, no major issues",neutral
+"It's a standard tool, does what it says",neutral
+"The book broke immediately, awful quality",negative
+"I'm so happy with this device, five stars",positive
+"The movie is a disaster, asking for a refund",negative
+"Great tool, works exactly as promised",positive
+"This website is neither good nor bad, just fine",neutral
+"It's a standard phone, does what it says",neutral
+The laptop is terrible and works poorly,negative
+"The phone is a disaster, asking for a refund",negative
+"Absolutely fantastic movie, highly recommend it",positive
+"Great course, works exactly as promised",positive
+"Wonderful experience with this book, will buy again",positive
+"Worst phone I have ever used, very disappointing",negative
+"This app is neither good nor bad, just fine",neutral
+The course is top quality and loads smoothly,positive
+"Absolutely fantastic camera, highly recommend it",positive
+This camera is amazing and responds great,positive
+"An ordinary website, meets basic requirements",neutral
+"The delivery functions normally, runs as described",neutral
+"This tool never works properly, frustrating",negative
+"The headphones works fine, no major issues",neutral
+"I hate this product, complete waste of money",negative
+"I regret buying this movie, total letdown",negative
+"I really love the hotel, it runs perfectly",positive
+"I regret buying this device, total letdown",negative
+"Excellent software, couldn't be more satisfied",positive
+"The app functions normally, works as described",neutral
+This subscription is amazing and performs great,positive
+"The restaurant is a disaster, asking for a refund",negative
+"Great app, works exactly as promised",positive
+"It's a decent game, works reasonably well",neutral
+"Extremely unhappy with this laptop, do not buy",negative
+"Extremely unhappy with this service, do not buy",negative
+"Horrible experience, the device failed completely",negative
+"The course broke immediately, awful quality",negative
+"Worst subscription I have ever used, very disappointing",negative
+"Worst service I have ever used, very disappointing",negative
+The book is terrible and functions poorly,negative
+The game is acceptable for the price,neutral
+"Horrible experience, the phone failed completely",negative
+"I'm so happy with this product, five stars",positive
+This delivery is amazing and functions great,positive
+"It's a decent phone, works reasonably well",neutral
+"The subscription broke immediately, awful quality",negative
+"Wonderful experience with this headphones, will buy again",positive
+"An ordinary software, meets basic requirements",neutral
+"The game is fine, nothing to complain about",neutral
+The delivery exceeded my expectations completely,positive
+"I hate this subscription, complete waste of money",negative
+"This course never works properly, frustrating",negative
+"This website made my day, truly impressive",positive
+"This hotel made my day, truly impressive",positive
+The camera is top quality and runs smoothly,positive
+"I'm so happy with this laptop, five stars",positive
+"An ordinary book, meets basic requirements",neutral
+The phone is acceptable for the price,neutral
+"I really love the tool, it runs perfectly",positive
+"The subscription functions normally, works as described",neutral
+"The movie functions normally, runs as described",neutral
+"Absolutely fantastic product, highly recommend it",positive
+"The app works fine, no major issues",neutral
+The hotel exceeded my expectations completely,positive
+The movie is acceptable for the price,neutral
+"Absolutely fantastic delivery, highly recommend it",positive
+"Nothing special about this game, it's average",neutral
+"The subscription is a disaster, asking for a refund",negative
+The phone is top quality and loads smoothly,positive
+"I regret buying this tool, total letdown",negative
+"Nothing special about this tool, it's average",neutral
+The website is terrible and functions poorly,negative
+The camera exceeded my expectations completely,positive
+"Worst camera I have ever used, very disappointing",negative
+"I'm so happy with this headphones, five stars",positive
+"The software broke immediately, awful quality",negative
+The camera is acceptable for the price,neutral
+"Absolutely fantastic website, highly recommend it",positive
+The gadget is top quality and operates smoothly,positive
+"The delivery is okay, it runs as expected",neutral
+The headphones is top quality and runs smoothly,positive
+"I'm so happy with this restaurant, five stars",positive
+"Extremely unhappy with this hotel, do not buy",negative
+"The website is fine, nothing to complain about",neutral
+The device exceeded my expectations completely,positive
+"This headphones never operates properly, frustrating",negative
+The restaurant is terrible and loads poorly,negative
+The laptop is top quality and runs smoothly,positive
+"The book works fine, no major issues",neutral
+"Horrible experience, the laptop failed completely",negative
+"It's a decent course, works reasonably well",neutral
+"Wonderful experience with this service, will buy again",positive
+The hotel is top quality and functions smoothly,positive
+"I really love the gadget, it works perfectly",positive
+"This delivery made my day, truly impressive",positive
+"The game is a disaster, asking for a refund",negative
+"I really love the camera, it works perfectly",positive
+This course is amazing and functions great,positive
+"This restaurant made my day, truly impressive",positive
+"This service never functions properly, frustrating",negative
+"The product is okay, it responds as expected",neutral
+"This movie is neither good nor bad, just fine",neutral
+"Great hotel, works exactly as promised",positive
+"The phone is okay, it works as expected",neutral
+"The software is a disaster, asking for a refund",negative
+"An ordinary app, meets basic requirements",neutral
+The delivery is terrible and runs poorly,negative
+"The delivery works fine, no major issues",neutral
+The phone is terrible and responds poorly,negative
+"An ordinary restaurant, meets basic requirements",neutral
+"The app is fine, nothing to complain about",neutral
+"Horrible experience, the hotel failed completely",negative
+"The course works fine, no major issues",neutral
+The app is terrible and runs poorly,negative
+"An ordinary delivery, meets basic requirements",neutral
+"An ordinary product, meets basic requirements",neutral
+"Horrible experience, the software failed completely",negative
+"Horrible experience, the book failed completely",negative
+"I really love the movie, it loads perfectly",positive
+"This game never operates properly, frustrating",negative
+"Nothing special about this gadget, it's average",neutral
+"Excellent camera, couldn't be more satisfied",positive
+"Extremely unhappy with this headphones, do not buy",negative
+"The service is fine, nothing to complain about",neutral
+"The phone works fine, no major issues",neutral
+"The camera is fine, nothing to complain about",neutral
+"Great game, works exactly as promised",positive
+"Horrible experience, the headphones failed completely",negative
+The headphones exceeded my expectations completely,positive
+"Extremely unhappy with this game, do not buy",negative
+"I regret buying this website, total letdown",negative
+The game exceeded my expectations completely,positive
+"The camera is okay, it functions as expected",neutral
+"Excellent subscription, couldn't be more satisfied",positive
+"Extremely unhappy with this device, do not buy",negative
+"Worst website I have ever used, very disappointing",negative
+"An ordinary gadget, meets basic requirements",neutral
+"The headphones is fine, nothing to complain about",neutral
+"The device broke immediately, awful quality",negative
+"It's a decent subscription, works reasonably well",neutral
+"The gadget is a disaster, asking for a refund",negative
+"I hate this movie, complete waste of money",negative
+The service is acceptable for the price,neutral
+"Wonderful experience with this camera, will buy again",positive
+"This headphones made my day, truly impressive",positive
+"Extremely unhappy with this movie, do not buy",negative
+"The app broke immediately, awful quality",negative
+The gadget is acceptable for the price,neutral
+"Great product, works exactly as promised",positive
+"Absolutely fantastic course, highly recommend it",positive
+"This laptop made my day, truly impressive",positive
+This book is amazing and operates great,positive
+"Absolutely fantastic tool, highly recommend it",positive
+This website is defective and functions badly,negative
+"Worst game I have ever used, very disappointing",negative
+"It's a standard delivery, does what it says",neutral
+"I'm so happy with this camera, five stars",positive
+"I regret buying this product, total letdown",negative
+"Extremely unhappy with this gadget, do not buy",negative
+"Nothing special about this course, it's average",neutral
+"The website works fine, no major issues",neutral
+"This book made my day, truly impressive",positive
+"I regret buying this app, total letdown",negative
+"Great software, works exactly as promised",positive
+"Excellent headphones, couldn't be more satisfied",positive
+The delivery is acceptable for the price,neutral
+"Excellent service, couldn't be more satisfied",positive
+"Great subscription, works exactly as promised",positive
+The software is top quality and performs smoothly,positive
+"This game is neither good nor bad, just fine",neutral
+"This product never functions properly, frustrating",negative
+The tool is acceptable for the price,neutral
+"This subscription never operates properly, frustrating",negative
+This camera is defective and works badly,negative
+"I'm so happy with this delivery, five stars",positive
+"The software functions normally, performs as described",neutral
+"The restaurant functions normally, works as described",neutral
+"I really love the software, it loads perfectly",positive
+"I hate this course, complete waste of money",negative
+"Worst movie I have ever used, very disappointing",negative
+"It's a standard movie, does what it says",neutral
+"It's a standard service, does what it says",neutral
+"This phone never operates properly, frustrating",negative
+"Nothing special about this camera, it's average",neutral
+"Excellent device, couldn't be more satisfied",positive
+"Absolutely fantastic device, highly recommend it",positive
+"Great website, works exactly as promised",positive
+"The laptop broke immediately, awful quality",negative
+"This subscription is neither good nor bad, just fine",neutral
+"It's a standard gadget, does what it says",neutral
+The device is top quality and runs smoothly,positive
+"The software is okay, it works as expected",neutral
+"This service is neither good nor bad, just fine",neutral
+"This service made my day, truly impressive",positive
+"I regret buying this delivery, total letdown",negative
+"The restaurant is okay, it responds as expected",neutral
+"I regret buying this gadget, total letdown",negative
+"Wonderful experience with this restaurant, will buy again",positive
+"Worst delivery I have ever used, very disappointing",negative
+"The service is okay, it functions as expected",neutral
+This headphones is defective and works badly,negative
+"I regret buying this course, total letdown",negative
+The headphones is acceptable for the price,neutral
+"Horrible experience, the app failed completely",negative
+"It's a standard book, does what it says",neutral
+The device is acceptable for the price,neutral
+"Absolutely fantastic laptop, highly recommend it",positive
+"Excellent phone, couldn't be more satisfied",positive
+"Wonderful experience with this phone, will buy again",positive
+"Excellent website, couldn't be more satisfied",positive
+"The device is okay, it works as expected",neutral
+The subscription is acceptable for the price,neutral
+"Worst hotel I have ever used, very disappointing",negative
+"An ordinary tool, meets basic requirements",neutral
+"Excellent gadget, couldn't be more satisfied",positive
+"It's a decent book, works reasonably well",neutral
+"This book is neither good nor bad, just fine",neutral
+"I hate this app, complete waste of money",negative
+"The course is a disaster, asking for a refund",negative
+"I hate this headphones, complete waste of money",negative
+"This phone made my day, truly impressive",positive
+"I hate this service, complete waste of money",negative
+"Absolutely fantastic subscription, highly recommend it",positive
+"The phone functions normally, functions as described",neutral
+"I regret buying this hotel, total letdown",negative
+"I really love the restaurant, it runs perfectly",positive
+"Wonderful experience with this subscription, will buy again",positive
+"Worst tool I have ever used, very disappointing",negative
+"The website is a disaster, asking for a refund",negative
+"This course made my day, truly impressive",positive
+This service is defective and loads badly,negative
+"The game broke immediately, awful quality",negative
+"Wonderful experience with this website, will buy again",positive
+This service is amazing and functions great,positive
+"Extremely unhappy with this course, do not buy",negative
+The service exceeded my expectations completely,positive
+"The laptop is fine, nothing to complain about",neutral
+The subscription is top quality and performs smoothly,positive
+"Absolutely fantastic game, highly recommend it",positive
+"Excellent laptop, couldn't be more satisfied",positive
+"The restaurant is fine, nothing to complain about",neutral
+This hotel is defective and runs badly,negative
+This gadget is amazing and responds great,positive
+"I'm so happy with this service, five stars",positive
+"The course functions normally, functions as described",neutral
+"This game made my day, truly impressive",positive
+"Nothing special about this service, it's average",neutral
+"It's a decent camera, works reasonably well",neutral
+"It's a standard software, does what it says",neutral
+"Extremely unhappy with this camera, do not buy",negative
+"Absolutely fantastic headphones, highly recommend it",positive
+The tool is top quality and works smoothly,positive
+"Great device, works exactly as promised",positive
+"The laptop is a disaster, asking for a refund",negative
+"Horrible experience, the website failed completely",negative
+"This book never works properly, frustrating",negative
+"Great phone, works exactly as promised",positive
+"This software made my day, truly impressive",positive
+"Excellent movie, couldn't be more satisfied",positive
+"Nothing special about this delivery, it's average",neutral
+"It's a decent restaurant, works reasonably well",neutral
+The software is acceptable for the price,neutral
+"Absolutely fantastic gadget, highly recommend it",positive
+"It's a standard app, does what it says",neutral
+"Worst app I have ever used, very disappointing",negative
+The laptop exceeded my expectations completely,positive
+"The gadget works fine, no major issues",neutral
+"It's a standard game, does what it says",neutral
+"Nothing special about this app, it's average",neutral
+"Nothing special about this device, it's average",neutral
+"I'm so happy with this app, five stars",positive
+"It's a standard hotel, does what it says",neutral
+"I really love the headphones, it operates perfectly",positive
+This product is amazing and runs great,positive
+"Horrible experience, the delivery failed completely",negative
+This headphones is amazing and responds great,positive
+"Horrible experience, the game failed completely",negative
+"I'm so happy with this subscription, five stars",positive
+"Wonderful experience with this tool, will buy again",positive
+This restaurant is amazing and loads great,positive
+"The software works fine, no major issues",neutral
+"I really love the course, it works perfectly",positive
+"The delivery is fine, nothing to complain about",neutral
+"The hotel works fine, no major issues",neutral
+"Excellent course, couldn't be more satisfied",positive
+"Nothing special about this software, it's average",neutral
+The app is top quality and performs smoothly,positive
+"I regret buying this headphones, total letdown",negative
+This tool is defective and functions badly,negative
+"I regret buying this subscription, total letdown",negative
+"I hate this game, complete waste of money",negative
+"I'm so happy with this software, five stars",positive
+"Wonderful experience with this hotel, will buy again",positive
+"Nothing special about this product, it's average",neutral
+"Excellent delivery, couldn't be more satisfied",positive
+"This laptop is neither good nor bad, just fine",neutral
+"Great delivery, works exactly as promised",positive
+"I hate this camera, complete waste of money",negative
+The course exceeded my expectations completely,positive
+The tool is terrible and functions poorly,negative
+"An ordinary phone, meets basic requirements",neutral
+"Absolutely fantastic app, highly recommend it",positive
+This course is defective and functions badly,negative
+"It's a decent delivery, works reasonably well",neutral
+"Extremely unhappy with this software, do not buy",negative
+"This device never runs properly, frustrating",negative
+"The movie is fine, nothing to complain about",neutral
+"I really love the delivery, it works perfectly",positive
+"The delivery broke immediately, awful quality",negative
+"This gadget never loads properly, frustrating",negative
+The phone exceeded my expectations completely,positive
+"I hate this tool, complete waste of money",negative
+"Great laptop, works exactly as promised",positive
+"I regret buying this book, total letdown",negative
+The hotel is terrible and performs poorly,negative
+"The hotel is a disaster, asking for a refund",negative
+"The app is a disaster, asking for a refund",negative
+"Wonderful experience with this game, will buy again",positive
+"The subscription is okay, it operates as expected",neutral
+"I really love the subscription, it functions perfectly",positive
+"It's a standard product, does what it says",neutral
+"I hate this device, complete waste of money",negative
+"The movie works fine, no major issues",neutral
+"The hotel is okay, it runs as expected",neutral
+"This camera is neither good nor bad, just fine",neutral
+"I'm so happy with this game, five stars",positive
+"An ordinary game, meets basic requirements",neutral
+"The tool broke immediately, awful quality",negative
+"I regret buying this camera, total letdown",negative
+This app is defective and loads badly,negative
+"The headphones broke immediately, awful quality",negative
+The subscription is terrible and performs poorly,negative
+"Nothing special about this hotel, it's average",neutral
+This phone is defective and runs badly,negative
+The game is top quality and functions smoothly,positive
+"This product made my day, truly impressive",positive
+"I really love the device, it loads perfectly",positive
+"Worst laptop I have ever used, very disappointing",negative
+"The gadget is fine, nothing to complain about",neutral
+"Extremely unhappy with this subscription, do not buy",negative
+This movie is defective and functions badly,negative
+"I really love the book, it loads perfectly",positive
+"This hotel is neither good nor bad, just fine",neutral
+"Extremely unhappy with this tool, do not buy",negative
+"The tool is fine, nothing to complain about",neutral
+"The product functions normally, works as described",neutral
+"An ordinary hotel, meets basic requirements",neutral
+"Nothing special about this restaurant, it's average",neutral
+"I'm so happy with this phone, five stars",positive
+This movie is amazing and runs great,positive
+"Nothing special about this website, it's average",neutral
+"I hate this gadget, complete waste of money",negative
+"The website broke immediately, awful quality",negative
+"Wonderful experience with this course, will buy again",positive
+The software is terrible and responds poorly,negative
+The game is terrible and runs poorly,negative
+This game is amazing and operates great,positive
+"This delivery is neither good nor bad, just fine",neutral
+"I regret buying this service, total letdown",negative
+The gadget exceeded my expectations completely,positive
+"The headphones is a disaster, asking for a refund",negative
+"An ordinary camera, meets basic requirements",neutral
+"It's a decent product, works reasonably well",neutral
+The website exceeded my expectations completely,positive
+The book exceeded my expectations completely,positive
+"Absolutely fantastic service, highly recommend it",positive
+"The camera broke immediately, awful quality",negative
+"Wonderful experience with this device, will buy again",positive
+"Wonderful experience with this movie, will buy again",positive
+"Excellent tool, couldn't be more satisfied",positive
+"Excellent product, couldn't be more satisfied",positive
+The restaurant is top quality and functions smoothly,positive
+"I regret buying this phone, total letdown",negative
+"It's a decent hotel, works reasonably well",neutral
+"I hate this phone, complete waste of money",negative
+The product is top quality and operates smoothly,positive
+"Excellent app, couldn't be more satisfied",positive
+"Horrible experience, the product failed completely",negative
+"Worst software I have ever used, very disappointing",negative
+"The restaurant broke immediately, awful quality",negative
+This gadget is defective and operates badly,negative
+This game is defective and works badly,negative
+The service is top quality and runs smoothly,positive
+"Horrible experience, the restaurant failed completely",negative
+"An ordinary headphones, meets basic requirements",neutral
+"Excellent restaurant, couldn't be more satisfied",positive
+This laptop is defective and runs badly,negative
+"Excellent game, couldn't be more satisfied",positive
+"The book functions normally, functions as described",neutral
+"Worst device I have ever used, very disappointing",negative
+"The course is fine, nothing to complain about",neutral
+This product is defective and functions badly,negative
+"Great service, works exactly as promised",positive
+"The tool works fine, no major issues",neutral
+"I hate this software, complete waste of money",negative
+"Extremely unhappy with this product, do not buy",negative
+"It's a standard laptop, does what it says",neutral
+"Nothing special about this phone, it's average",neutral
+"An ordinary service, meets basic requirements",neutral
+"Worst gadget I have ever used, very disappointing",negative
+The hotel is acceptable for the price,neutral
+"I regret buying this software, total letdown",negative
+"The website is okay, it runs as expected",neutral
+"This delivery never performs properly, frustrating",negative
+"I hate this restaurant, complete waste of money",negative
+"The camera works fine, no major issues",neutral
+This restaurant is defective and performs badly,negative
+"The laptop functions normally, runs as described",neutral
+"Wonderful experience with this app, will buy again",positive
+"This laptop never responds properly, frustrating",negative
+"Extremely unhappy with this restaurant, do not buy",negative
+"It's a decent software, works reasonably well",neutral
+"The service is a disaster, asking for a refund",negative
+"This phone is neither good nor bad, just fine",neutral
+"The book is okay, it works as expected",neutral
+The software exceeded my expectations completely,positive
+"I hate this delivery, complete waste of money",negative
+The app exceeded my expectations completely,positive
+"Nothing special about this subscription, it's average",neutral
+"It's a standard course, does what it says",neutral
+"The phone is fine, nothing to complain about",neutral
+"It's a decent gadget, works reasonably well",neutral
+"The headphones functions normally, performs as described",neutral
+"I hate this website, complete waste of money",negative
+"The phone broke immediately, awful quality",negative
+"The camera is a disaster, asking for a refund",negative
+The book is acceptable for the price,neutral
+"The movie is okay, it loads as expected",neutral
+"Great book, works exactly as promised",positive
+"I hate this laptop, complete waste of money",negative
+"Nothing special about this headphones, it's average",neutral
+"I'm so happy with this course, five stars",positive
+"I really love the phone, it runs perfectly",positive
+The movie is top quality and operates smoothly,positive
+"Worst course I have ever used, very disappointing",negative
+"It's a decent headphones, works reasonably well",neutral
+"This restaurant is neither good nor bad, just fine",neutral
+This delivery is defective and loads badly,negative
+"This tool made my day, truly impressive",positive
+"Nothing special about this laptop, it's average",neutral
+"It's a standard restaurant, does what it says",neutral
+The subscription exceeded my expectations completely,positive
+The restaurant is acceptable for the price,neutral
+"Worst book I have ever used, very disappointing",negative
+"Absolutely fantastic hotel, highly recommend it",positive
+This phone is amazing and runs great,positive
+The book is top quality and functions smoothly,positive
+The device is terrible and functions poorly,negative
+"I hate this book, complete waste of money",negative
+"This website never responds properly, frustrating",negative
+"Worst product I have ever used, very disappointing",negative
+"Great headphones, works exactly as promised",positive
+"The device is a disaster, asking for a refund",negative
+"The hotel functions normally, responds as described",neutral
+"Extremely unhappy with this book, do not buy",negative
+"Great restaurant, works exactly as promised",positive
+"Wonderful experience with this delivery, will buy again",positive
+The laptop is acceptable for the price,neutral
+"It's a decent service, works reasonably well",neutral
+The gadget is terrible and responds poorly,negative
+"An ordinary device, meets basic requirements",neutral
+"The game works fine, no major issues",neutral
+"It's a standard camera, does what it says",neutral
+"Horrible experience, the course failed completely",negative
+"The product works fine, no major issues",neutral
+The headphones is terrible and responds poorly,negative
+"Extremely unhappy with this delivery, do not buy",negative
+"This movie never loads properly, frustrating",negative
+"I really love the product, it loads perfectly",positive
+"The headphones is okay, it works as expected",neutral
+"This software never runs properly, frustrating",negative
+"Wonderful experience with this gadget, will buy again",positive
+This software is defective and works badly,negative
+"Nothing special about this book, it's average",neutral
+"This camera made my day, truly impressive",positive
+"Excellent book, couldn't be more satisfied",positive
+"This app never operates properly, frustrating",negative
+"The game is okay, it responds as expected",neutral
+"Horrible experience, the subscription failed completely",negative
+"The gadget is okay, it functions as expected",neutral
+"This camera never operates properly, frustrating",negative
+"This tool is neither good nor bad, just fine",neutral
+"This hotel never operates properly, frustrating",negative
+"Excellent hotel, couldn't be more satisfied",positive
+"It's a decent device, works reasonably well",neutral
+"Horrible experience, the gadget failed completely",negative
+"It's a decent tool, works reasonably well",neutral
+"The service works fine, no major issues",neutral
+"I regret buying this game, total letdown",negative
+The service is terrible and responds poorly,negative
+"An ordinary movie, meets basic requirements",neutral
+"The game functions normally, operates as described",neutral
+"I really love the service, it works perfectly",positive
+"It's a decent app, works reasonably well",neutral
+"Absolutely fantastic phone, highly recommend it",positive
+"The product broke immediately, awful quality",negative
+"This subscription made my day, truly impressive",positive
+This subscription is defective and performs badly,negative
+"It's a decent movie, works reasonably well",neutral
+"The device functions normally, loads as described",neutral
+"The restaurant works fine, no major issues",neutral
+"Horrible experience, the service failed completely",negative
+"The delivery is a disaster, asking for a refund",negative
+"The laptop works fine, no major issues",neutral
+"I'm so happy with this movie, five stars",positive
+This tool is amazing and responds great,positive
+"The movie broke immediately, awful quality",negative
+"This app made my day, truly impressive",positive
+"The hotel broke immediately, awful quality",negative
+"I'm so happy with this gadget, five stars",positive
+This software is amazing and loads great,positive
+"Horrible experience, the tool failed completely",negative
+"An ordinary course, meets basic requirements",neutral
+"The course is okay, it functions as expected",neutral
+"The service functions normally, works as described",neutral
+"The tool is a disaster, asking for a refund",negative
+"Extremely unhappy with this phone, do not buy",negative
+The movie exceeded my expectations completely,positive
